@@ -1,1 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karan Vadodariya — Designer</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #0d0d0d;
+            color: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: #ffffff;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+
+        a:hover {
+            opacity: 0.7;
+        }
+
+        /* Header / Navigation */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: rgba(13, 13, 13, 0.85);
+            backdrop-filter: blur(10px);
+            z-index: 100;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: -0.5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 8rem 5% 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 8vw, 6.5rem);
+            font-weight: 700;
+            letter-spacing: -2px;
+            line-height: 1.05;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 2vw, 1.5rem);
+            color: #a0a0a0;
+            max-width: 600px;
+        }
+
+        /* Projects Showcase Placeholder */
+        .projects {
+            padding: 4rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: #181818;
+            border: 1px solid #2a2a2a;
+            border-radius: 12px;
+            height: 280px;
+            display: flex;
+            align-items: flex-end;
+            padding: 1.5rem;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #555;
+        }
+
+        .project-card span {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 8rem 5% 6rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            border-top: 1px solid #222;
+        }
+
+        .contact h2 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 600;
+            letter-spacing: -1px;
+            margin-bottom: 1rem;
+        }
+
+        .contact p {
+            color: #a0a0a0;
+            font-size: 1.1rem;
+            max-width: 550px;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .contact-links a {
+            width: fit-content;
+            border-bottom: 1px solid #444;
+            padding-bottom: 2px;
+        }
+
+        /* Footer */
+        footer {
+            padding: 2rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #666;
+            font-size: 0.9rem;
+            border-top: 1px solid #1a1a1a;
+        }
+
+        .badge {
+            background: #222;
+            color: #fff;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <header>
+        <div class="logo">Karan Vadodariya</div>
+        <nav>
+            <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </nav>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main>
+        <section class="hero">
+            <h1>Karan Vadodariya</h1>
+            <p>Designer of web, app and brand work. Scroll to fly through thirteen projects.</p>
+        </section>
+
+        <!-- Placeholder Grid for the 13 Projects -->
+        <section class="projects" aria-label="Projects">
+            <div class="project-card"><span>Project 01 — Web Design</span></div>
+            <div class="project-card"><span>Project 02 — App Design</span></div>
+            <div class="project-card"><span>Project 03 — Brand Identity</span></div>
+            <!-- Add more cards up to Project 13 as needed -->
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact">
+            <h2>Let's work together</h2>
+            <p>Explore the website and app projects above, or get in touch on LinkedIn.</p>
+            
+            <div class="contact-links">
+                <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:karanvadodariya99@gmail.com">karanvadodariya99@gmail.com</a>
+                <a href="tel:+916359227991">+91 63592 27991</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div>
+            <span class="badge">KV</span> Built by Karan Vadodariya
+        </div>
+        <div>Close</div>
+    </footer>
+
+</body>
+</html>
 
